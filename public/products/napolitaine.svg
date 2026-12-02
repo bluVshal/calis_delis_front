@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Napolitaine">
+  <rect width="600" height="400" fill="#f3e6cf"/>
+  <circle cx="300" cy="215" r="150" fill="#ead6b3"/>
+  <ellipse cx="300" cy="255" rx="120" ry="30" fill="#e9c48a"/><rect x="180" y="200" width="240" height="55" fill="#e9c48a"/>
+    <ellipse cx="300" cy="200" rx="120" ry="30" fill="#f1a7b5"/><rect x="180" y="226" width="240" height="8" fill="#b3263a"/>
+  <text x="300" y="350" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#3b2116">Napolitaine</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <!-- Step 2, Pick a time: a calendar with a day chosen, and a clock at half past. Decorative. -->
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.5" stop-color="#fffdf9" stop-opacity="0"/>
+      <stop offset="0.86" stop-color="#fffdf9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" fill="#f3e6cf"/>
+  <circle cx="200" cy="125" r="118" fill="#ead6b3"/>
+
+  <!-- Calendar page -->
+  <rect x="92" y="34" width="212" height="214" rx="16" fill="#d9c3a0"/>
+  <rect x="86" y="28" width="212" height="214" rx="16" fill="#fffdf9"/>
+  <path d="M86 44a16 16 0 0 1 16-16h180a16 16 0 0 1 16 16v32H86z" fill="#7a3e1d"/>
+  <rect x="120" y="46" width="70" height="10" rx="5" fill="#f3e6cf" opacity="0.85"/>
+  <!-- rings -->
+  <rect x="122" y="16" width="10" height="26" rx="5" fill="#3b2116"/>
+  <rect x="252" y="16" width="10" height="26" rx="5" fill="#3b2116"/>
+  <!-- days: 7 × 5 -->
+  <g fill="#f3e6cf">
+    <rect x="98" y="88" width="22" height="22" rx="5"/><rect x="126" y="88" width="22" height="22" rx="5"/><rect x="154" y="88" width="22" height="22" rx="5"/><rect x="182" y="88" width="22" height="22" rx="5"/><rect x="210" y="88" width="22" height="22" rx="5"/><rect x="238" y="88" width="22" height="22" rx="5"/><rect x="266" y="88" width="22" height="22" rx="5"/>
+    <rect x="98" y="118" width="22" height="22" rx="5"/><rect x="126" y="118" width="22" height="22" rx="5"/><rect x="154" y="118" width="22" height="22" rx="5"/><rect x="182" y="118" width="22" height="22" rx="5"/><rect x="210" y="118" width="22" height="22" rx="5"/><rect x="238" y="118" width="22" height="22" rx="5"/><rect x="266" y="118" width="22" height="22" rx="5"/>
+    <rect x="98" y="148" width="22" height="22" rx="5"/><rect x="126" y="148" width="22" height="22" rx="5"/><rect x="154" y="148" width="22" height="22" rx="5"/><rect x="210" y="148" width="22" height="22" rx="5"/><rect x="238" y="148" width="22" height="22" rx="5"/><rect x="266" y="148" width="22" height="22" rx="5"/>
+    <rect x="98" y="178" width="22" height="22" rx="5"/><rect x="126" y="178" width="22" height="22" rx="5"/><rect x="154" y="178" width="22" height="22" rx="5"/><rect x="182" y="178" width="22" height="22" rx="5"/><rect x="210" y="178" width="22" height="22" rx="5"/><rect x="238" y="178" width="22" height="22" rx="5"/><rect x="266" y="178" width="22" height="22" rx="5"/>
+    <rect x="98" y="208" width="22" height="22" rx="5"/><rect x="126" y="208" width="22" height="22" rx="5"/><rect x="154" y="208" width="22" height="22" rx="5"/>
+  </g>
+  <!-- closed Mondays, lighter -->
+  <g fill="#e4d6c1" opacity="0.6">
+    <rect x="98" y="88" width="22" height="22" rx="5"/><rect x="98" y="118" width="22" height="22" rx="5"/><rect x="98" y="148" width="22" height="22" rx="5"/><rect x="98" y="178" width="22" height="22" rx="5"/><rect x="98" y="208" width="22" height="22" rx="5"/>
+  </g>
+  <!-- the chosen day -->
+  <rect x="182" y="148" width="22" height="22" rx="5" fill="#7a3e1d"/>
+  <circle cx="193" cy="159" r="17" fill="none" stroke="#b3263a" stroke-width="3"/>
+  <path d="M187 159l4 4 7-8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Clock showing half past -->
+  <circle cx="306" cy="196" r="48" fill="#3b2116" opacity="0.15"/>
+  <circle cx="300" cy="190" r="48" fill="#fffdf9" stroke="#7a3e1d" stroke-width="6"/>
+  <g stroke="#7a3e1d" stroke-width="3" stroke-linecap="round">
+    <path d="M300 148v7M300 225v7M258 190h7M335 190h7"/>
+  </g>
+  <!-- the half-hour pickup window, then the hands at 7:30 -->
+  <path d="M300 152a38 38 0 0 1 0 76" fill="none" stroke="#f1a7b5" stroke-width="5" opacity="0.7"/>
+  <path d="M300 190l-15 15" stroke="#3b2116" stroke-width="5" stroke-linecap="round"/>
+  <path d="M300 190v32" stroke="#3b2116" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="300" cy="190" r="5" fill="#b3263a"/>
+
+  <rect width="400" height="260" fill="url(#fade)"/>
+</svg>

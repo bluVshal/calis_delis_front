@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Wholemeal loaf">
+  <rect width="600" height="400" fill="#f3e6cf"/>
+  <circle cx="300" cy="215" r="150" fill="#ead6b3"/>
+  <path d="M160 270c0-70 60-120 140-120s140 50 140 120z" fill="#c27a3a"/>
+    <path d="M230 190l20 40M300 175v45M370 190l-20 40" stroke="#7a3e1d" stroke-width="10" stroke-linecap="round"/>
+  <text x="300" y="350" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#3b2116">Wholemeal loaf</text>
+</svg>

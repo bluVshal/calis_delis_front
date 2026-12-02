@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Bûche de Noël">
+  <rect width="600" height="400" fill="#f3e6cf"/>
+  <circle cx="300" cy="215" r="150" fill="#ead6b3"/>
+  <rect x="150" y="180" width="280" height="90" rx="45" fill="#5a3220"/>
+    <path d="M200 190q20 30 0 70" fill="none" stroke="#3b2116" stroke-width="6" stroke-linecap="round"/><path d="M260 198q20 30 0 70" fill="none" stroke="#3b2116" stroke-width="6" stroke-linecap="round"/><path d="M320 190q20 30 0 70" fill="none" stroke="#3b2116" stroke-width="6" stroke-linecap="round"/><path d="M380 198q20 30 0 70" fill="none" stroke="#3b2116" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="430" cy="225" rx="28" ry="45" fill="#f6ecd7"/><path d="M430 225m-4 0a4 4 0 1 1 8 0a10 10 0 1 1-18 0a16 16 0 1 1 30 0" fill="none" stroke="#5a3220" stroke-width="5"/>
+    <path d="M250 182c-20-25 10-35 20-15c10-20 40-10 20 15z" fill="#2f6b3a"/><circle cx="270" cy="178" r="9" fill="#b3263a"/><circle cx="284" cy="184" r="8" fill="#b3263a"/>
+    <circle cx="180" cy="200" r="3" fill="#fff"/><circle cx="330" cy="190" r="3" fill="#fff"/><circle cx="360" cy="240" r="3" fill="#fff"/><circle cx="220" cy="250" r="3" fill="#fff"/><circle cx="300" cy="215" r="3" fill="#fff"/>
+  <text x="300" y="350" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#3b2116">Bûche de Noël</text>
+</svg>

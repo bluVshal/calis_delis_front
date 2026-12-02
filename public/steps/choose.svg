@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <!-- Step 1, Choose: a finger tapping an item on the menu. Decorative. -->
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.5" stop-color="#fffdf9" stop-opacity="0"/>
+      <stop offset="0.86" stop-color="#fffdf9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" fill="#f3e6cf"/>
+  <circle cx="200" cy="125" r="118" fill="#ead6b3"/>
+
+  <!-- The menu on a phone -->
+  <rect x="100" y="18" width="200" height="236" rx="22" fill="#3b2116"/>
+  <rect x="110" y="30" width="180" height="212" rx="12" fill="#fffdf9"/>
+  <rect x="122" y="40" width="74" height="96" rx="9" fill="#f3e6cf"/>
+  <rect x="204" y="40" width="74" height="96" rx="9" fill="#fbecd2" stroke="#7a3e1d" stroke-width="3"/>
+  <rect x="122" y="144" width="74" height="92" rx="9" fill="#f3e6cf"/>
+  <rect x="204" y="144" width="74" height="92" rx="9" fill="#f3e6cf"/>
+  <!-- croissant -->
+  <g transform="translate(159 86) scale(0.2) translate(-300 -190)">
+    <path d="M150 250c20-80 90-120 150-120s130 40 150 120c-30-10-60-20-80-15-10-40-40-60-70-60s-60 20-70 60c-20-5-50 5-80 15z" fill="#c27a3a"/>
+    <path d="M240 150l20 85M300 135v95M360 150l-20 85" stroke="#7a3e1d" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <!-- napolitaine (the one being chosen) -->
+  <ellipse cx="241" cy="96" rx="26" ry="8" fill="#e9c48a"/><rect x="215" y="80" width="52" height="16" fill="#e9c48a"/>
+  <ellipse cx="241" cy="80" rx="26" ry="8" fill="#f1a7b5"/><rect x="215" y="88" width="52" height="3" fill="#b3263a"/>
+  <!-- loaf -->
+  <path d="M136 206c0-18 11-30 23-30s23 12 23 30z" fill="#c27a3a"/>
+  <path d="M150 186l4 9M159 182v11M168 186l-4 9" stroke="#7a3e1d" stroke-width="3" stroke-linecap="round"/>
+  <!-- cake -->
+  <rect x="219" y="180" width="44" height="28" rx="3" fill="#4a2a1c"/><rect x="219" y="192" width="44" height="3" fill="#f6ecd7"/>
+  <circle cx="230" cy="176" r="4" fill="#b3263a"/><circle cx="241" cy="176" r="4" fill="#b3263a"/><circle cx="252" cy="176" r="4" fill="#b3263a"/>
+  <!-- price lines -->
+  <rect x="132" y="118" width="30" height="6" rx="3" fill="#d9c3a0"/>
+  <rect x="214" y="118" width="30" height="6" rx="3" fill="#7a3e1d"/>
+  <rect x="132" y="220" width="30" height="6" rx="3" fill="#d9c3a0"/>
+  <rect x="214" y="220" width="30" height="6" rx="3" fill="#d9c3a0"/>
+  <!-- tick on the chosen item -->
+  <circle cx="270" cy="48" r="11" fill="#2f6b3a"/>
+  <path d="M265 48l4 4 7-8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Tap ripples -->
+  <circle cx="246" cy="104" r="14" fill="none" stroke="#7a3e1d" stroke-width="2.5" opacity="0.45"/>
+  <circle cx="246" cy="104" r="24" fill="none" stroke="#7a3e1d" stroke-width="2" opacity="0.2"/>
+
+  <!-- The hand: sleeve, fist, pointing index finger -->
+  <rect x="236" y="214" width="66" height="50" rx="6" fill="#7a3e1d" transform="rotate(-14 269 239)"/>
+  <rect x="240" y="150" width="62" height="76" rx="22" fill="#d79b74"/>
+  <rect x="237" y="100" width="20" height="74" rx="10" fill="#d79b74"/>
+  <rect x="241" y="104" width="12" height="11" rx="5" fill="#f0c7a8"/>
+  <rect x="256" y="152" width="42" height="17" rx="8.5" fill="#c98a62"/>
+  <rect x="256" y="170" width="44" height="17" rx="8.5" fill="#c98a62"/>
+  <rect x="256" y="188" width="42" height="17" rx="8.5" fill="#c98a62"/>
+  <rect x="228" y="178" width="40" height="17" rx="8.5" fill="#d79b74" stroke="#c4845d" stroke-width="2" transform="rotate(-28 248 186)"/>
+
+  <rect width="400" height="260" fill="url(#fade)"/>
+</svg>
