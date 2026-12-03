@@ -1,7 +1,8 @@
 # Calis Delice International: front end
 
 A demo bakery where customers pre-order bread, viennoiserie and Mauritian
-pastries, pick a half-hour pickup window, and pay with a Stripe test card.
+pastries, pick a half-hour pickup window, and pay. Payment is simulated in the
+live demo.
 
 **This is a portfolio project.** The bakery is fictional, nothing is for sale,
 no real payment is ever taken, and all orders are wiped every night.
@@ -13,6 +14,8 @@ no real payment is ever taken, and all orders are wiped every night.
 This repository is the React front end. The API, database and payment logic
 live in [calis_delis_back](https://github.com/bluVshal/calis_delis_back).
 
+**[Read how it works](https://github.com/bluVshal/calis_delis_back/blob/main/docs/HOW-IT-WORKS.md)**, with a diagram and a real example.
+
 ## What you can do on the site
 
 - **Browse the menu.** Thirteen items in four categories: bread,
@@ -22,9 +25,9 @@ live in [calis_delis_back](https://github.com/bluVshal/calis_delis_back).
   takes a limited number of orders and each item has a daily batch size, so
   the page shows what's still available and greys out the rest. Cakes need
   two days' notice, so earlier times aren't offered.
-- **Pay with a test card.** Checkout runs through Stripe in test mode
-  (4242 4242 4242 4242, any future date, any CVC). Your slot and items are
-  held for 30 minutes while you pay.
+- **Pay, without real money.** The live demo marks orders as paid straight
+  away. With a Stripe test key, the API uses Stripe's test checkout and holds
+  your slot and items while you pay.
 - **Track your orders.** See each order's status and the confirmation email
   it would have sent, shown on screen instead.
 - **See the manager's side.** A read-only view of the next three days'
