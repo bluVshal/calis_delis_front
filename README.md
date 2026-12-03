@@ -6,10 +6,9 @@ pastries, pick a half-hour pickup window, and pay with a Stripe test card.
 **This is a portfolio project.** The bakery is fictional, nothing is for sale,
 no real payment is ever taken, and all orders are wiped every night.
 
-<!-- Add the live link and a screenshot here once the site is deployed:
-**Live demo:** https://…
-![The menu page](docs/screenshot.png)
--->
+**Live demo:** https://calis-delis.vercel.app
+
+<!-- Add a screenshot here: ![The menu page](docs/screenshot.png) -->
 
 This repository is the React front end. The API, database and payment logic
 live in [calis_delis_back](https://github.com/bluVshal/calis_delis_back).
