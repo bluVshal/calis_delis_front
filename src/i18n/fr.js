@@ -105,6 +105,8 @@ export default {
     notePlaceholder: 'Par exemple : « Joyeux anniversaire Lina » sur le gâteau',
     reserving: 'Réservation de votre créneau…',
     pay: 'Passer la commande',
+    retrySafe: 'Vous pouvez réessayer sans risque. Votre commande ne sera pas passée deux fois.',
+    seeSaved: 'Voir votre commande enregistrée',
     holdNote: 'Ceci est une démonstration. Aucun paiement réel n’est effectué.',
   },
   orders: {
@@ -194,6 +196,7 @@ export default {
       itemOffMenu: 'Cet article n’est plus à la carte.',
       tooSoon: 'Ce créneau est trop proche pour la cuisine. Veuillez en choisir un plus tard.',
       slotFull: 'Ce créneau vient d’être complet. Veuillez en choisir un autre.',
+      alreadySaved: 'Votre première commande a déjà été enregistrée. Vérifiez-la avant d’en passer une autre.',
       paymentFailed: 'Le paiement n’a pas pu démarrer. Veuillez réessayer.',
       maxLines: 'Une précommande peut contenir jusqu’à {{count}} articles différents.',
       maxQuantity: 'Pour plus de {{count}} exemplaires d’un même article, veuillez appeler la boulangerie.',

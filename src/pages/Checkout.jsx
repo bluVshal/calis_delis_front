@@ -5,6 +5,7 @@ import { api } from '../api.js'
 import { DemoSignIn, ErrorNote, Loading } from '../components/ui.jsx'
 import { money, pickupWindow, shortDay } from '../format.js'
 import { productText } from '../i18n/catalog.js'
+import { endOrderRequest, orderRequestId } from '../orderRequest.js'
 import { useApi, useSession } from '../session.jsx'
 import { useBasket } from './Cart.jsx'
 
@@ -96,12 +97,15 @@ function PickupForm({ lines, total, leadHours }) {
     try {
       const { checkoutUrl } = await api('/orders', {
         method: 'POST',
-        body: { items: lines.map((l) => ({ productId: l.productId, quantity: l.quantity })), slotId, note },
+        body: { items: lines.map((l) => ({ productId: l.productId, quantity: l.quantity })), slotId, note, requestId: orderRequestId() },
       })
+      endOrderRequest()
       window.location.assign(checkoutUrl)
     } catch (e) {
       setError(e)
       setSubmitting(false)
+      // Nothing is in doubt any more: the customer knows about the first order.
+      if (e.body?.savedOrderId) endOrderRequest()
       // Someone may have taken the slot or the last items: show the latest picture.
       if (e.status === 409) { slots.reload(); stock.reload(); setSlotId(null) }
     }
@@ -183,6 +187,9 @@ function PickupForm({ lines, total, leadHours }) {
         </ul>
         <p className="total">{t('cart.total')} <strong>{money(total)}</strong></p>
         {error && <ErrorNote error={error} />}
+        {/* No clear answer: the order may or may not have been saved. */}
+        {error && (error.status === 0 || error.status >= 500) && <p className="note">{t('checkout.retrySafe')}</p>}
+        {error?.body?.savedOrderId && <p><Link to={`/orders/${error.body.savedOrderId}`}>{t('checkout.seeSaved')}</Link></p>}
         <button type="submit" className="button button--wide" disabled={!slotId || submitting || problems.length > 0}>
           {submitting ? t('checkout.reserving') : t('checkout.pay')}
         </button>

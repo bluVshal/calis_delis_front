@@ -24,6 +24,7 @@ const EXACT = {
   'This item is no longer on the menu.': 'errors.api.itemOffMenu',
   'That pickup time is too soon for the kitchen. Please choose a later one.': 'errors.api.tooSoon',
   'That pickup time has just filled up. Please choose another.': 'errors.api.slotFull',
+  'Your first order was already saved. Please check it before placing another.': 'errors.api.alreadySaved',
   'Payment could not be started. Please try again.': 'errors.api.paymentFailed',
 }
 

@@ -107,6 +107,8 @@ export default {
     notePlaceholder: 'For example: “Happy birthday Lina” on the cake',
     reserving: 'Reserving your slot…',
     pay: 'Place order',
+    retrySafe: 'You can safely try again. Your order will not be placed twice.',
+    seeSaved: 'See your saved order',
     holdNote: 'This is a demo. No real payment is taken.',
   },
   orders: {
